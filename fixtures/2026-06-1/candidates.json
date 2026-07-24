@@ -1,0 +1,124 @@
+{
+  "valid": {
+    "version": "2026-06-1",
+    "occurredAt": "2026-06-22T09:00:00.000Z",
+    "host": "example.com",
+    "pathname": "/pricing",
+    "method": "GET",
+    "outcome": "success",
+    "crawlerId": "openai-gptbot",
+    "matcherVersion": "2026-06-1",
+    "sdkVersion": "0.1.0"
+  },
+  "forbidden": [
+    {
+      "version": "2026-06-1",
+      "occurredAt": "2026-06-22T09:00:00.000Z",
+      "host": "example.com",
+      "pathname": "/pricing",
+      "method": "GET",
+      "outcome": "success",
+      "crawlerId": "openai-gptbot",
+      "matcherVersion": "2026-06-1",
+      "sdkVersion": "0.1.0",
+      "clientIp": "203.0.113.42"
+    },
+    {
+      "version": "2026-06-1",
+      "occurredAt": "2026-06-22T09:00:00.000Z",
+      "host": "example.com",
+      "pathname": "/pricing",
+      "method": "GET",
+      "outcome": "success",
+      "crawlerId": "openai-gptbot",
+      "matcherVersion": "2026-06-1",
+      "sdkVersion": "0.1.0",
+      "cookie": "session=private"
+    },
+    {
+      "version": "2026-06-1",
+      "occurredAt": "2026-06-22T09:00:00.000Z",
+      "host": "example.com",
+      "pathname": "/pricing?email=private@example.com",
+      "method": "GET",
+      "outcome": "success",
+      "crawlerId": "openai-gptbot",
+      "matcherVersion": "2026-06-1",
+      "sdkVersion": "0.1.0"
+    },
+    {
+      "version": "2026-06-1",
+      "occurredAt": "2026-06-22T09:00:00.000Z",
+      "host": "example.com",
+      "pathname": "/pricing",
+      "method": "GET",
+      "outcome": "success",
+      "crawlerId": "openai-gptbot",
+      "matcherVersion": "2026-06-1",
+      "sdkVersion": "0.1.0",
+      "authorization": "Bearer private"
+    },
+    {
+      "version": "2026-06-1",
+      "occurredAt": "2026-06-22T09:00:00.000Z",
+      "host": "example.com",
+      "pathname": "/pricing",
+      "method": "GET",
+      "outcome": "success",
+      "crawlerId": "openai-gptbot",
+      "matcherVersion": "2026-06-1",
+      "sdkVersion": "0.1.0",
+      "rawUserAgent": "GPTBot/1.0"
+    },
+    {
+      "version": "2026-06-1",
+      "occurredAt": "2026-06-22T09:00:00.000Z",
+      "host": "example.com",
+      "pathname": "/pricing",
+      "method": "GET",
+      "outcome": "success",
+      "crawlerId": "openai-gptbot",
+      "matcherVersion": "2026-06-1",
+      "sdkVersion": "0.1.0",
+      "headers": {
+        "x-private": "secret"
+      }
+    },
+    {
+      "version": "2026-06-1",
+      "occurredAt": "2026-06-22T09:00:00.000Z",
+      "host": "example.com",
+      "pathname": "/pricing",
+      "method": "GET",
+      "outcome": "success",
+      "crawlerId": "openai-gptbot",
+      "matcherVersion": "2026-06-1",
+      "sdkVersion": "0.1.0",
+      "requestBody": "private"
+    },
+    {
+      "version": "2026-06-1",
+      "occurredAt": "2026-06-22T09:00:00.000Z",
+      "host": "example.com",
+      "pathname": "/pricing",
+      "method": "GET",
+      "outcome": "success",
+      "crawlerId": "openai-gptbot",
+      "matcherVersion": "2026-06-1",
+      "sdkVersion": "0.1.0",
+      "responseBody": "private"
+    },
+    {
+      "version": "2026-06-1",
+      "occurredAt": "2026-06-22T09:00:00.000Z",
+      "host": "example.com",
+      "pathname": "/pricing",
+      "method": "GET",
+      "outcome": "success",
+      "crawlerId": "openai-gptbot",
+      "matcherVersion": "2026-06-1",
+      "sdkVersion": "0.1.0",
+      "credential": "crw_private"
+    }
+  ]
+}

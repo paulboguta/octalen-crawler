@@ -1,0 +1,44 @@
+{
+  "name": "@octalen/crawler",
+  "version": "0.1.0",
+  "description": "Minimal, privacy-safe AI crawler tracking for Node HTTP servers.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "check-types": "tsc --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "npm run test && npm run check-types && npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/paulboguta/octalen-crawler.git"
+  },
+  "bugs": {
+    "url": "https://github.com/paulboguta/octalen-crawler/issues"
+  },
+  "homepage": "https://github.com/paulboguta/octalen-crawler#readme",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.13.14",
+    "typescript": "^6.0.0",
+    "vitest": "^4.1.6"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}
