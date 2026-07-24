@@ -241,7 +241,16 @@ export function createCrawlerTracker(options: TrackerOptions): CrawlerTracker {
         ...pending,
         ...(refreshInFlight ? [refreshInFlight] : []),
       ]).then(() => undefined);
-      await Promise.race([work, new Promise<void>((resolve) => setTimeout(resolve, Math.max(0, waitMs)))]);
+      let timer: ReturnType<typeof setTimeout> | undefined;
+      const timeout = new Promise<void>((resolve) => {
+        timer = setTimeout(resolve, Math.max(0, waitMs));
+        timer.unref?.();
+      });
+      try {
+        await Promise.race([work, timeout]);
+      } finally {
+        if (timer) clearTimeout(timer);
+      }
     },
 
     pending: () => pending.size,

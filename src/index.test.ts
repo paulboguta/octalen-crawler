@@ -32,6 +32,20 @@ async function serve(tracker: ReturnType<typeof createCrawlerTracker>) {
 }
 
 describe("@octalen/crawler", () => {
+  it("clears the losing shutdown timer when pending work settles first", async () => {
+    vi.useFakeTimers();
+    try {
+      const tracker = createCrawlerTracker({
+        credential: "secret",
+        endpoint: "https://api.example/events",
+      });
+      await tracker.flush(5_000);
+      expect(vi.getTimerCount()).toBe(0);
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+
   it("leaves normal application responses unchanged and sends only the allowlisted event", async () => {
     const sent: RequestInit[] = [];
     const tracker = createCrawlerTracker({ credential: "secret", endpoint: "https://api.example/events", fetch: async (_url, init) => { sent.push(init!); return new Response(null, { status: 202 }); } });
